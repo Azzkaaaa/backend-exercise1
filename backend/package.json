@@ -1,0 +1,27 @@
+{
+  "name": "backend-exercise1",
+  "version": "1.0.0",
+  "description": "just some exercise for backend dev",
+  "homepage": "https://github.com/Azzkaaaa/backend-exercise1#readme",
+  "bugs": {
+    "url": "https://github.com/Azzkaaaa/backend-exercise1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Azzkaaaa/backend-exercise1.git"
+  },
+  "license": "ISC",
+  "author": "Azka",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.2",
+    "nodemon": "^3.1.11"
+  }
+}
